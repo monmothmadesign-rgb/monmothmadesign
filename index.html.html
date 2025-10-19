@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mon mothma design - Інтегроване Портфоліо</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Kyiv+Type+Serif&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .font-kyiv-serif {
+            font-family: 'Kyiv Type Serif', serif;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        .page-content {
+            display: block;
+        }
+        .details-page {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Головний контент сторінки -->
+    <div id="main-content" class="page-content">
+        <!-- Header -->
+        <header class="bg-white shadow-md sticky top-0 z-50">
+            <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+                <a href="#" class="text-2xl font-bold text-gray-900 font-kyiv-serif">mon mothma design</a>
+                <div class="hidden md:flex space-x-6 items-center">
+                    <a href="#portfolio" class="text-gray-600 hover:text-indigo-600 transition duration-300">Послуги</a>
+                    <a href="#services" class="text-gray-600 hover:text-indigo-600 transition duration-300">Детальніше</a>
+                    <a href="#about" class="text-gray-600 hover:text-indigo-600 transition duration-300">Про мене</a>
+                    <a href="#contact" class="text-gray-600 hover:text-indigo-600 transition duration-300">Контакти</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-900 focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                    </button>
+                </div>
+            </nav>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#portfolio" class="block text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md">Послуги</a>
+                <a href="#services" class="block text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md">Детальніше</a>
+                <a href="#about" class="block text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md">Про мене</a>
+                <a href="#contact" class="block text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md">Контакти</a>
+            </div>
+        </header>
+
+        <main>
+            <!-- Hero Section -->
+            <section class="bg-white py-20">
+                <div class="container mx-auto px-6 text-center">
+                    <h1 class="text-4xl md:text-6xl font-bold text-gray-900 leading-tight">Ваші спогади, що житимуть вічно</h1>
+                    <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">Професійний фотодрук на глянцевому папері - ваше вікно у спогади! Втілюйте ідеї та мрії разом зі мною!</p>
+                    <p class="mt-2 text-gray-500 max-w-2xl mx-auto">(всі подробиці за посиланням нижче)</p>
+                    <button id="show-details-btn" class="mt-8 inline-block bg-indigo-600 text-white text-lg font-semibold py-3 px-8 rounded-lg hover:bg-indigo-700 transition duration-300">Переглянути подробиці друку</button>
+                </div>
+            </section>
+
+            <!-- Portfolio Section -->
+            <section id="portfolio" class="py-20">
+                <div class="container mx-auto px-6">
+                    <h2 class="text-3xl font-bold text-center mb-12">Останні роботи та новинки</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        
+                        <!-- Portfolio Item 1 -->
+                        <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                            <img src="https://placehold.co/600x400/6366f1/ffffff?text=Фотокартки" alt="Фотокартки та листівки" class="w-full h-56 object-cover">
+                            <div class="p-6">
+                                <h3 class="text-xl font-bold mb-2">Фотокартки та листівки</h3>
+                                <p class="text-gray-600 mb-4">Яскравий та насичений друк на глянцевому папері. Створення персонального дизайну та втілення Вашої мрії наяву!</p>
+                                <span class="inline-block bg-indigo-100 text-indigo-800 text-sm font-semibold mr-2 px-2.5 py-0.5 rounded-full">Новинка</span>
+                                <span class="inline-block bg-gray-200 text-gray-800 text-sm font-semibold mr-2 px-2.5 py-0.5 rounded-full">PGP</span>
+                            </div>
+                        </div>
+
+                        <!-- Portfolio Item 2 -->
+                        <div id="show-website-details-trigger" class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 cursor-pointer">
+                            <img src="https://placehold.co/600x400/ec4899/ffffff?text=Вебсайт" alt="Вебсайт та адаптиви дизайнів" class="w-full h-56 object-cover">
+                            <div class="p-6">
+                                <h3 class="text-xl font-bold mb-2">Вебсайт та адаптиви дизайнів</h3>
+                                <p class="text-gray-600 mb-4">Ваш власний унікальний та неповторний сайт: безліч функцій, сотні шрифтів, персональні зображення.</p>
+                                <span class="inline-block bg-pink-100 text-pink-800 text-sm font-semibold mr-2 px-2.5 py-0.5 rounded-full">Дизайн</span>
+                                 <span class="inline-block bg-gray-200 text-gray-800 text-sm font-semibold mr-2 px-2.5 py-0.5 rounded-full">вебформат</span>
+                            </div>
+                        </div>
+
+                        <!-- Portfolio Item 3 -->
+                        <div id="show-photobook-details-trigger" class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 cursor-pointer">
+                            <img src="https://placehold.co/600x400/f59e0b/ffffff?text=Фотокнига" alt="Фотокнига" class="w-full h-56 object-cover">
+                            <div class="p-6">
+                                <h3 class="text-xl font-bold mb-2">Дизайн та верстка</h3>
+                                <p class="text-gray-600 mb-4">Індивідуальна розробка дизайну вашої фотокниги. Якісні матеріали та увага до кожної деталі.</p>
+                                <span class="inline-block bg-amber-100 text-amber-800 text-sm font-semibold mr-2 px-2.5 py-0.5 rounded-full">Верстка</span>
+                                <span class="inline-block bg-gray-200 text-gray-800 text-sm font-semibold mr-2 px-2.5 py-0.5 rounded-full">друк</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- New Web Services Subsection -->
+                    <h2 class="text-3xl font-bold text-center mt-20 mb-12">Додаткові веб-послуги</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        
+                        <!-- Картка 1: Створення сайтів -->
+                        <div id="show-website-details-trigger-2" class="bg-white rounded-lg shadow-lg p-8 text-center transform hover:-translate-y-2 transition-transform duration-300 cursor-pointer">
+                            <svg class="w-16 h-16 mx-auto text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            <h3 class="text-xl font-bold mb-2 mt-4">Створення сайтів</h3>
+                            <p class="text-gray-600">Розробка сучасних, швидких та адаптивних веб-сайтів під ключ.</p>
+                        </div>
+
+                        <!-- Картка 2: SEO -->
+                        <div id="show-seo-details-trigger" class="bg-white rounded-lg shadow-lg p-8 text-center transform hover:-translate-y-2 transition-transform duration-300 cursor-pointer">
+                            <svg class="w-16 h-16 mx-auto text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                            <h3 class="text-xl font-bold mb-2 mt-4">SEO Оптимізація</h3>
+                            <p class="text-gray-600">Просування вашого сайту в пошукових системах для залучення клієнтів.</p>
+                        </div>
+
+                        <!-- Картка 3: Аналітика -->
+                        <div class="bg-white rounded-lg shadow-lg p-8 text-center transform hover:-translate-y-2 transition-transform duration-300">
+                             <svg class="w-16 h-16 mx-auto text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                            <h3 class="text-xl font-bold mb-2 mt-4">Веб-Аналітика</h3>
+                            <p class="text-gray-600">Аналіз поведінки користувачів для покращення ефективності сайту.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+            
+            <!-- Services Section -->
+            <section id="services" class="py-20 bg-white">
+                <!-- ... (цей розділ залишається без змін) ... -->
+                 <div class="container mx-auto px-6">
+                    <h2 class="text-3xl font-bold text-center mb-12">Мої послуги</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                        <div class="bg-gray-50 p-8 rounded-lg">
+                             <svg class="w-16 h-16 mx-auto mb-4 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                            <h3 class="text-xl font-bold mb-2">Друк на фотопапері</h3>
+                            <p class="text-gray-600">Перетворення ваших фото у витвір мистецтва на глянцевому чи матовому папері.</p>
+                        </div>
+                        <div class="bg-gray-50 p-8 rounded-lg">
+                            <svg class="w-16 h-16 mx-auto mb-4 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                            <h3 class="text-xl font-bold mb-2">Розробка власного дизайну</h3>
+                            <p class="text-gray-600">Розроблю дизайн банера, візитівок, листівок вашої продукції! Також є можливість провести ребрендинг та докорінні зміни зовнішнього вигляду.</p>
+                        </div>
+                        <div class="bg-gray-50 p-8 rounded-lg">
+                             <svg class="w-16 h-16 mx-auto mb-4 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            <h3 class="text-xl font-bold mb-2">Дизайн та верстка</h3>
+                            <p class="text-gray-600">Створення унікальних фотокниг, каталогів та альбомів, які збережуть ваші найкращі моменти.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- About Me Section -->
+            <section id="about" class="py-20">
+                 <div class="container mx-auto px-6">
+                    <div class="flex justify-center">
+                        <div class="w-full lg:w-2/3 text-center">
+                            <h2 class="text-3xl font-bold mb-4">Привіт, я Дмитро</h2>
+                            <p class="text-gray-600 leading-relaxed mb-4">Я веб-дизайнер із пристрастю до фотографії та поліграфії. Моя мета — допомогти вам зберегти найцінніші моменти життя у красивій та якісній формі. Я вірю, що кожна фотографія має свою історію, і моє завдання — розповісти її найкращим чином, чи то на великому полотні, чи на сторінках затишної фотокниги.</p>
+                            <p class="text-gray-600 leading-relaxed">Я використовую тільки професійне обладнання та якісні матеріали, щоб гарантувати довговічність та яскравість кольорів ваших замовлень.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Contact Section -->
+            <section id="contact" class="py-20 bg-indigo-700 text-white">
+                <!-- ... (цей розділ залишається без змін) ... -->
+                <div class="container mx-auto px-6 text-center">
+                    <h2 class="text-3xl font-bold mb-4">Давайте створимо щось чудове разом!</h2>
+                    <p class="max-w-2xl mx-auto mb-8">Маєте ідею для друку або потрібна консультація? Напишіть мені, і я з радістю відповім на всі ваші запитання.</p>
+                    <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                        <a href="mailto:mon.mothma.design@gmail.com" class="w-full sm:w-auto bg-white text-indigo-700 text-lg font-semibold py-3 px-8 rounded-lg hover:bg-gray-200 transition duration-300">Написати на пошту</a>
+                        <a href="tel:+380931980588" class="w-full sm:w-auto border-2 border-white text-white text-lg font-semibold py-3 px-8 rounded-lg hover:bg-white hover:text-indigo-700 transition duration-300">Зателефонувати</a>
+                        <div class="relative inline-block text-left w-full sm:w-auto">
+                            <div>
+                                <button type="button" id="messenger-button" class="w-full inline-flex justify-center rounded-lg border-2 border-white px-8 py-3 bg-transparent text-lg font-semibold text-white hover:bg-white hover:text-indigo-700 transition duration-300" aria-haspopup="true" aria-expanded="true">
+                                    Написати в месенджерах
+                                </button>
+                            </div>
+                            <div id="messenger-menu" class="hidden origin-top-right absolute right-0 mt-2 w-56 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5 z-50 bottom-full mb-2 sm:bottom-auto sm:mb-0">
+                                <div class="py-1" role="menu" aria-orientation="vertical" aria-labelledby="messenger-button">
+                                    <a href="https://t.me/mon_mothma_design" target="_blank" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">Telegram</a>
+                                    <a href="https://wa.me/380961775991" target="_blank" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">WhatsApp</a>
+                                    <a href="viber://chat?number=%2B380961775991" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">Viber</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <!-- Footer -->
+        <footer class="bg-gray-900 text-white py-8">
+            <!-- ... (цей розділ залишається без змін) ... -->
+             <div class="container mx-auto px-6 text-center">
+                <p>&copy; 2025 Носик Дмитро. Всі права захищено.</p>
+                <div class="flex justify-center space-x-4 mt-4">
+                    <a href="https://www.instagram.com/mon.mothma_design?igsh=MXBwamdzamxhaGNuZw%3D%3D&utm_source=qr" target="_blank" class="hover:text-indigo-400">Instagram</a>
+                    <a href="#" class="hover:text-indigo-400">Facebook</a>
+                    <a href="https://t.me/mon_mothma_design" target="_blank" class="hover:text-indigo-400">Telegram</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- Сторінка з подробицями про Фотодрук -->
+    <div id="details-page" class="details-page">
+        <div class="bg-white min-h-screen">
+            <div class="container mx-auto px-6 py-12">
+                <button class="back-to-main-btn mb-8 inline-flex items-center text-indigo-600 hover:text-indigo-800 transition duration-300">
+                    <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    Назад на головну
+                </button>
+                <h1 class="text-4xl font-bold text-gray-900 mb-4">Подробиці про фотодрук</h1>
+                <p class="text-lg text-gray-600 mb-10">Тут ви знайдете всю необхідну інформацію про види паперу, процес друку та ціни на наші послуги.</p>
+                
+                <!-- Section: Paper Types -->
+                <div class="mb-12">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">Види паперу та їх особливості</h2>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div class="bg-gray-50 p-6 rounded-lg">
+                            <h3 class="text-xl font-semibold mb-2">Глянцевий папір</h3>
+                            <p class="text-gray-600">Ідеально підходить для яскравих та насичених фотографій. Блискуча поверхня підкреслює кольори та деталі, роблячи зображення "живим". Чудовий вибір для портретів та пейзажів.</p>
+                        </div>
+                        <div class="bg-gray-50 p-6 rounded-lg">
+                            <h3 class="text-xl font-semibold mb-2">Матовий папір</h3>
+                            <p class="text-gray-600">Має неблискучу поверхню, що запобігає появі відблисків та відбитків пальців. Надає фотографіям м'якості та глибини. Добре підходить для чорно-білих знімків та художніх фото.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section: Price List -->
+                <div class="mb-12">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">Прайс-лист на послуги друку</h2>
+                    <div class="overflow-x-auto bg-white rounded-lg shadow">
+                        <table class="w-full text-sm text-left text-gray-500">
+                            <thead class="text-xs text-gray-700 uppercase bg-gray-50">
+                                <tr>
+                                    <th scope="col" class="px-6 py-3">Формат</th>
+                                    <th scope="col" class="px-6 py-3">Глянцевий папір (ціна за шт.)</th>
+                                    <th scope="col" class="px-6 py-3">Матовий папір (ціна за шт.)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="bg-white border-b">
+                                    <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap">10x15 см</th>
+                                    <td class="px-6 py-4">10.00 грн</td>
+                                    <td class="px-6 py-4">8.50 грн</td>
+                                </tr>
+                                <tr class="bg-gray-50 border-b">
+                                    <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap">13x18 см</th>
+                                    <td class="px-6 py-4">15.00 грн</td>
+                                    <td class="px-6 py-4">13.00 грн</td>
+                                </tr>
+                                <tr class="bg-white border-b">
+                                    <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap">15x21 см (A5)</th>
+                                    <td class="px-6 py-4">18.00 грн</td>
+                                    <td class="px-6 py-4">20.00 грн</td>
+                                </tr>
+                                <tr class="bg-gray-50 border-b">
+                                    <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap">21x30 см (A4)</th>
+                                    <td class="px-6 py-4">35.00 грн</td>
+                                    <td class="px-6 py-4">38.00 грн</td>
+                                </tr>
+                                <tr class="bg-white">
+                                    <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap">30x42 см (A3)</th>
+                                    <td class="px-6 py-4">70.00 грн</td>
+                                    <td class="px-6 py-4">75.00 грн</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="text-sm text-gray-500 mt-4">* Мінімальне замовлення - 100 грн. Для нестандартних розмірів ціна розраховується індивідуально.</p>
+                </div>
+
+                <!-- Section: How to Order -->
+                <div class="text-center">
+                    <h2 class="text-2xl font-bold text-gray-900 mb-4">Як замовити друк?</h2>
+                    <p class="text-gray-600 mb-6 max-w-2xl mx-auto">Надішліть ваші фотографії на електронну пошту або в месенджер, вказавши бажаний розмір та тип паперу. Я зв'яжуся з вами для уточнення деталей.</p>
+                    <button class="order-btn bg-indigo-600 text-white text-lg font-semibold py-3 px-8 rounded-lg hover:bg-indigo-700 transition duration-300">Перейти до контактів</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- НОВА сторінка з подробицями про Вебсайт -->
+    <div id="website-details-page" class="details-page">
+        <div class="bg-white min-h-screen">
+            <div class="container mx-auto px-6 py-12">
+                <button class="back-to-main-btn mb-8 inline-flex items-center text-indigo-600 hover:text-indigo-800 transition duration-300">
+                    <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    Назад на головну
+                </button>
+
+                <header class="mb-10 text-center">
+                    <h1 class="text-3xl sm:text-4xl font-bold text-indigo-600">Процес Створення Сайту: від Ідеї до Запуску</h1>
+                    <p class="text-gray-600 mt-2">Кожен етап важливий для створення якісного та ефективного продукту.</p>
+                </header>
+
+                <div class="space-y-8 max-w-4xl mx-auto">
+                    <!-- Етапи -->
+                    <div class="bg-gray-50 p-6 rounded-xl shadow-md">
+                        <h2 class="text-2xl font-semibold mb-3 text-green-600">Етап 1: Планування та Аналіз</h2>
+                        <ul class="list-disc list-inside space-y-2 text-gray-700">
+                            <li><strong>Визначення мети сайту:</strong> Чітке розуміння, для чого створюється сайт (продажі, інформація, імідж).</li>
+                            <li><strong>Аналіз цільової аудиторії:</strong> Хто ваші користувачі? Які їхні потреби та очікування?</li>
+                            <li><strong>Аналіз конкурентів:</strong> Дослідження сильних та слабких сторін сайтів-конкурентів.</li>
+                            <li><strong>Складання технічного завдання (ТЗ):</strong> Детальний документ, що описує всі вимоги до функціоналу та дизайну.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-xl shadow-md">
+                        <h2 class="text-2xl font-semibold mb-3 text-blue-600">Етап 2: Дизайн (UI/UX)</h2>
+                        <p class="mb-4 text-gray-700">На цьому етапі створюється візуальний вигляд та логіка взаємодії користувача з сайтом.</p>
+                        <ul class="list-disc list-inside space-y-2 text-gray-700">
+                            <li><strong>UX (User Experience):</strong> Проектування логічної структури, навігації та шляхів користувача. Створення прототипів (wireframes).</li>
+                            <li><strong>UI (User Interface):</strong> Розробка візуальної концепції, підбір кольорів, шрифтів, іконок. Створення детальних макетів (mockups).</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-xl shadow-md">
+                        <h2 class="text-2xl font-semibold mb-3 text-yellow-500">Етап 3: Розробка та Адаптивність</h2>
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">Технології</h3>
+                                <ul class="list-disc list-inside space-y-2 text-gray-700">
+                                    <li><strong>Frontend:</strong> HTML, CSS, JavaScript.</li>
+                                    <li><strong>CMS/Фреймворки:</strong> WordPress, React, Vue.</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">Адаптивний Дизайн</h3>
+                                <p class="text-gray-700">Гарантує коректне відображення сайту на всіх пристроях.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-center mt-12">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-4">Зацікавились створенням сайту?</h2>
+                        <p class="text-gray-600 mb-6">Зв'яжіться зі мною, щоб обговорити ваш проект.</p>
+                        <button class="order-btn bg-indigo-600 text-white text-lg font-semibold py-3 px-8 rounded-lg hover:bg-indigo-700 transition duration-300">Обговорити проект</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- НОВА сторінка з подробицями про Фотокниги -->
+    <div id="photobook-details-page" class="details-page">
+        <div class="bg-white min-h-screen">
+            <div class="container mx-auto px-6 py-12">
+                <button class="back-to-main-btn mb-8 inline-flex items-center text-indigo-600 hover:text-indigo-800 transition duration-300">
+                    <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    Назад на головну
+                </button>
+
+                <header class="mb-10 text-center">
+                    <h1 class="text-3xl sm:text-4xl font-bold text-amber-600">Дизайн та Верстка Фотокниг</h1>
+                    <p class="text-gray-600 mt-2">Збережіть ваші найтепліші спогади у вигляді стильної та якісної фотокниги.</p>
+                </header>
+
+                <div class="space-y-12 max-w-4xl mx-auto">
+                    <!-- Section: Why Photobook -->
+                    <div class="text-center">
+                         <img src="https://placehold.co/600x300/f59e0b/ffffff?text=Ваша+Історія" alt="Фотокнига" class="w-full h-auto object-cover rounded-lg shadow-lg mb-6">
+                        <h2 class="text-2xl font-semibold text-gray-800 mb-3">Що таке фотокнига?</h2>
+                        <p class="text-gray-700 leading-relaxed">Фотокнига — це сучасний спосіб оформлення фотографій, надрукованих безпосередньо на сторінках книги. На відміну від традиційного фотоальбому, тут кожна сторінка є цілісним колажем з ваших знімків, тексту та графічних елементів, що розповідає унікальну історію: весілля, подорожі, першого року життя дитини або будь-якої іншої важливої події.</p>
+                    </div>
+                    
+                    <!-- Section: Process -->
+                    <div class="bg-gray-50 p-6 rounded-xl shadow-md">
+                        <h2 class="text-2xl font-semibold mb-4 text-indigo-600">Процес створення вашої ідеальної фотокниги</h2>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <span class="flex-shrink-0 flex items-center justify-center h-8 w-8 rounded-full bg-indigo-500 text-white font-bold mr-4">1</span>
+                                <p class="text-gray-700"><strong>Обговорення ідеї.</strong> Ми разом визначаємо стиль, формат, кількість сторінок та основну концепцію майбутньої книги.</p>
+                            </li>
+                             <li class="flex items-start">
+                                <span class="flex-shrink-0 flex items-center justify-center h-8 w-8 rounded-full bg-indigo-500 text-white font-bold mr-4">2</span>
+                                <p class="text-gray-700"><strong>Відбір фотографій.</strong> Ви надаєте фотографії, а я допомагаю відібрати найкращі кадри та вибудувати їх у логічну історію.</p>
+                            </li>
+                             <li class="flex items-start">
+                                <span class="flex-shrink-0 flex items-center justify-center h-8 w-8 rounded-full bg-indigo-500 text-white font-bold mr-4">3</span>
+                                <p class="text-gray-700"><strong>Розробка дизайну.</strong> Я створюю унікальний макет для кожного розвороту, враховуючи ваші побажання.</p>
+                            </li>
+                             <li class="flex items-start">
+                                <span class="flex-shrink-0 flex items-center justify-center h-8 w-8 rounded-full bg-indigo-500 text-white font-bold mr-4">4</span>
+                                <p class="text-gray-700"><strong>Узгодження та друк.</strong> Ви затверджуєте фінальний макет, після чого книга відправляється до професійної типографії.</p>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Section: Materials -->
+                    <div class="bg-gray-50 p-6 rounded-xl shadow-md">
+                        <h2 class="text-2xl font-semibold mb-3 text-green-600">Якість у кожній деталі</h2>
+                         <ul class="list-disc list-inside space-y-2 text-gray-700">
+                            <li><strong>Обкладинка:</strong> Тверда ламінована, тканинна або зі шкірозамінника з можливістю персоналізації (тиснення, фото).</li>
+                            <li><strong>Папір:</strong> Якісний крейдований папір різної щільності з матовим або глянцевим покриттям.</li>
+                            <li><strong>Друк:</strong> Професійний фотодрук, що забезпечує яскравість та довговічність кольорів.</li>
+                        </ul>
+                    </div>
+
+                    <div class="text-center mt-12">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-4">Хочете замовити фотокнигу?</h2>
+                        <p class="text-gray-600 mb-6">Давайте обговоримо деталі вашого унікального проекту!</p>
+                        <button class="order-btn bg-amber-500 text-white text-lg font-semibold py-3 px-8 rounded-lg hover:bg-amber-600 transition duration-300">Обговорити проект</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- НОВА сторінка з подробицями про SEO -->
+    <div id="seo-details-page" class="details-page">
+        <div class="bg-white min-h-screen">
+            <div class="container mx-auto px-6 py-12">
+                <button class="back-to-main-btn mb-8 inline-flex items-center text-indigo-600 hover:text-indigo-800 transition duration-300">
+                    <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    Назад на головну
+                </button>
+
+                <header class="mb-10 text-center">
+                    <h1 class="text-3xl sm:text-4xl font-bold text-green-600">SEO Оптимізація: Ваш Шлях до Перших Позицій</h1>
+                    <p class="text-gray-600 mt-2">Залучіть більше клієнтів з пошукових систем Google та інших.</p>
+                </header>
+
+                <div class="space-y-12 max-w-4xl mx-auto">
+                    <!-- Section: What is SEO -->
+                    <div class="text-center">
+                         <img src="https://placehold.co/600x300/10b981/ffffff?text=Зростання+Трафіку" alt="Графік зростання трафіку" class="w-full h-auto object-cover rounded-lg shadow-lg mb-6">
+                        <h2 class="text-2xl font-semibold text-gray-800 mb-3">Що таке SEO і навіщо воно вам?</h2>
+                        <p class="text-gray-700 leading-relaxed">SEO (Search Engine Optimization) — це комплекс заходів для покращення видимості вашого сайту в результатах пошукових систем. Простіше кажучи, це робота, яка допомагає вашому сайту з'являтися вище у видачі Google, коли потенційні клієнти шукають ваші товари чи послуги. Більше видимості означає більше відвідувачів, а отже — більше замовлень.</p>
+                    </div>
+                    
+                    <!-- Section: Process -->
+                    <div class="bg-gray-50 p-6 rounded-xl shadow-md">
+                        <h2 class="text-2xl font-semibold mb-4 text-indigo-600">Ключові етапи SEO-просування</h2>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <span class="flex-shrink-0 flex items-center justify-center h-8 w-8 rounded-full bg-green-500 text-white font-bold mr-4">1</span>
+                                <p class="text-gray-700"><strong>Технічний аудит сайту.</strong> Перевірка на наявність помилок, які заважають індексації сайту пошуковими системами (швидкість завантаження, мобільна адаптація, дублі сторінок тощо).</p>
+                            </li>
+                             <li class="flex items-start">
+                                <span class="flex-shrink-0 flex items-center justify-center h-8 w-8 rounded-full bg-green-500 text-white font-bold mr-4">2</span>
+                                <p class="text-gray-700"><strong>Збір семантичного ядра.</strong> Підбір ключових слів та фраз, за якими користувачі шукають ваші послуги.</p>
+                            </li>
+                             <li class="flex items-start">
+                                <span class="flex-shrink-0 flex items-center justify-center h-8 w-8 rounded-full bg-green-500 text-white font-bold mr-4">3</span>
+                                <p class="text-gray-700"><strong>Внутрішня оптимізація.</strong> Написання унікальних текстів, оптимізація заголовків (Title, H1), мета-тегів (Description) та зображень відповідно до семантичного ядра.</p>
+                            </li>
+                             <li class="flex items-start">
+                                <span class="flex-shrink-0 flex items-center justify-center h-8 w-8 rounded-full bg-green-500 text-white font-bold mr-4">4</span>
+                                <p class="text-gray-700"><strong>Зовнішня оптимізація.</strong> Нарощування якісної посилальної маси (посилання з інших авторитетних сайтів), що підвищує довіру пошукових систем до вашого ресурсу.</p>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Section: Benefits -->
+                    <div class="bg-gray-50 p-6 rounded-xl shadow-md">
+                        <h2 class="text-2xl font-semibold mb-3 text-blue-600">Переваги для вашого бізнесу</h2>
+                         <ul class="list-disc list-inside space-y-2 text-gray-700">
+                            <li><strong>Довгостроковий результат:</strong> На відміну від платної реклами, ефект від SEO зберігається надовго.</li>
+                            <li><strong>Цільовий трафік:</strong> На сайт приходять користувачі, які вже зацікавлені у вашому продукті.</li>
+                            <li><strong>Підвищення довіри:</strong> Високі позиції в пошуку асоціюються у користувачів з надійністю та авторитетністю бренду.</li>
+                            <li><strong>Зростання продажів:</strong> Більше трафіку та довіри неминуче призводить до збільшення кількості клієнтів.</li>
+                        </ul>
+                    </div>
+
+                    <div class="text-center mt-12">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-4">Готові підкорювати пошукові системи?</h2>
+                        <p class="text-gray-600 mb-6">Зв'яжіться зі мною, щоб отримати безкоштовну консультацію та розробити індивідуальну стратегію просування.</p>
+                        <button class="order-btn bg-green-500 text-white text-lg font-semibold py-3 px-8 rounded-lg hover:bg-green-600 transition duration-300">Замовити SEO-аудит</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Mobile menu toggle
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+            mobileMenuLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // Messenger dropdown toggle
+            const messengerButton = document.getElementById('messenger-button');
+            const messengerMenu = document.getElementById('messenger-menu');
+            if (messengerButton) {
+                messengerButton.addEventListener('click', (event) => {
+                    event.stopPropagation();
+                    messengerMenu.classList.toggle('hidden');
+                });
+            }
+            window.addEventListener('click', (event) => {
+                if (messengerMenu && !messengerMenu.classList.contains('hidden')) {
+                    if (!messengerButton.contains(event.target)) {
+                        messengerMenu.classList.add('hidden');
+                    }
+                }
+            });
+            
+            // Page switching logic
+            const mainContent = document.getElementById('main-content');
+            const allDetailPages = document.querySelectorAll('.details-page');
+            let scrollPosition = 0;
+
+            const showPage = (pageToShow) => {
+                scrollPosition = window.pageYOffset || document.documentElement.scrollTop;
+                mainContent.style.display = 'none';
+                allDetailPages.forEach(p => p.style.display = 'none');
+                pageToShow.style.display = 'block';
+                window.scrollTo(0, 0);
+            };
+
+            const showMainContent = () => {
+                allDetailPages.forEach(p => p.style.display = 'none');
+                mainContent.style.display = 'block';
+                window.scrollTo(0, scrollPosition);
+            };
+
+            // Photo Details Page Logic
+            const detailsPage = document.getElementById('details-page');
+            const showDetailsBtn = document.getElementById('show-details-btn');
+            showDetailsBtn.addEventListener('click', () => showPage(detailsPage));
+
+            // Website Details Page Logic
+            const websiteDetailsPage = document.getElementById('website-details-page');
+            const showWebsiteDetailsTrigger = document.getElementById('show-website-details-trigger');
+            showWebsiteDetailsTrigger.addEventListener('click', () => showPage(websiteDetailsPage));
+            
+            // Website Details Page Logic for new card
+            const showWebsiteDetailsTrigger2 = document.getElementById('show-website-details-trigger-2');
+            if(showWebsiteDetailsTrigger2) {
+                showWebsiteDetailsTrigger2.addEventListener('click', () => showPage(websiteDetailsPage));
+            }
+
+            // Photobook Details Page Logic
+            const photobookDetailsPage = document.getElementById('photobook-details-page');
+            const showPhotobookDetailsTrigger = document.getElementById('show-photobook-details-trigger');
+            if (showPhotobookDetailsTrigger) {
+                showPhotobookDetailsTrigger.addEventListener('click', () => showPage(photobookDetailsPage));
+            }
+
+            // SEO Details Page Logic
+            const seoDetailsPage = document.getElementById('seo-details-page');
+            const showSeoDetailsTrigger = document.getElementById('show-seo-details-trigger');
+            if (showSeoDetailsTrigger) {
+                showSeoDetailsTrigger.addEventListener('click', () => showPage(seoDetailsPage));
+            }
+            
+            // Back buttons
+            document.querySelectorAll('.back-to-main-btn').forEach(btn => {
+                btn.addEventListener('click', showMainContent);
+            });
+            
+            // "Order" buttons
+            document.querySelectorAll('.order-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    showMainContent();
+                    // Timeout to ensure main content is visible before scrolling
+                    setTimeout(() => {
+                         document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+                    }, 0);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
